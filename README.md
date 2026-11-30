@@ -8,7 +8,7 @@ Finance student · Future data analyst
 ## About me
 
 <!-- Mission 1: replace the line below with 2 or 3 sentences about you. -->
-I'm a finance major with a minor in Fintech at the University of Delaware. I love learning new things and gaining hands-on experience. I enjoy watching baseball and football as i am a big yankees and jets fan.
+I'm a finance major with a minor in Fintech at the University of Delaware. I love learning new things and gaining hands-on experience. I enjoy watching baseball and football as I am a big Yankees and Jets fan.
 
 ## My skills
 
