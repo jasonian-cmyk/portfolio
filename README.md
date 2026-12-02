@@ -27,6 +27,7 @@ I'm a finance major with a minor in Fintech at the University of Delaware. I lov
 
 <!-- Mission 2: this link works once you create projects/project-1.md -->
 - [My first project](projects/project-1.md)
+- [My second project](projects/project-2.md)
 
 ## Contact
 
